@@ -1,15 +1,17 @@
 ---
 title: "O que significa o morcego como animal de poder: morte e renascimento"
 description: "Descubra o significado do morcego como animal de poder: morte, renascimento, intuição e a coragem de atravessar a própria sombra interior."
-slug: "morcego-animal-de-poder-significado"
-subnicho: "enciclopedia-animal"
-palavra_chave: "o que significa o morcego como animal de poder"
-tipo: "cluster"
-pilar_slug: "animais-de-poder"
+slug: morcego-animal-de-poder-significado
+subnicho: enciclopedia-animal
+palavra_chave: o que significa o morcego como animal de poder
+tipo: cluster
+pilar_slug: animais-de-poder
 data: "2026-11-28T19:19:27Z"
-imagem_capa: "/images/morcego-animal-de-poder-significado.jpg"
-imagem_alt: "Ilustração simbólica de um morcego em voo noturno sob a lua, representando o animal de poder do renascimento e da escuta interior"
-autor: "Cecilia Aranha"
+imagem_capa: /images/morcego-animal-de-poder-significado-documental.jpg
+imagem_alt: Registro fotográfico documental de Morcego em habitat natural
+autor: Cecilia Aranha
+imagem_legenda: "Fotografia documental de Morcego: Rialto Gondoliers. Registro fotográfico: Saffron Blaze (CC BY-SA 3.0)."
+imagem_fonte_url: "https://commons.wikimedia.org/wiki/File:Rialto_Gondoliers.jpg"
 ---
 Você se percebe inquieto quando a noite chega, como se algo antigo despertasse no escuro. O morcego surge nesse limiar — não como prenúncio de medo, mas como guardião da travessia. Como animal de poder, ele significa morte e renascimento, transformação, intuição e a coragem de navegar a própria sombra. Quando se aproxima, convida você a refletir sobre renascimentos simbólicos, sem promessas de cura ou previsão.
 
@@ -20,6 +22,11 @@ O morcego como animal de poder significa morte e renascimento, transformação e
 Na tradição maia, essa força recebeu o nome de Camazotz. Na Casa dos Morcegos, dentro do submundo Xibalbá, os Gêmeos Heróis enfrentam o guardião como prova de iniciação — não mero pavor, mas rito de passagem. Descer ao escuro para voltar transformado.
 
 Na China, o morcego é "fú", homófono de felicidade. Cinco morcegos representam as cinco bênçãos: saúde, riqueza, longevidade, boa sorte e virtude. A criatura que o Ocidente associou ao terror é, para os chineses, amuleto de fortuna — como vimos no [guia completo sobre animais de poder no xamanismo](/posts/animais-de-poder/).
+
+<figure class="post-inline-figure">
+  <img src="/images/morcego-animal-de-poder-significado.jpg" alt="Representação artística simbólica de Morcego" width="800" height="800" loading="lazy" decoding="async" />
+  <figcaption>Representação artística simbólica: a medicina arquetípica de Morcego no imaginário ancestral.</figcaption>
+</figure>
 
 ## Como o morcego enxerga no escuro e o que isso ensina sobre intuição?
 
