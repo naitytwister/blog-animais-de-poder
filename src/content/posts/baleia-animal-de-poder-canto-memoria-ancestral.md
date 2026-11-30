@@ -1,15 +1,17 @@
 ---
 title: "O Canto que Adia o Fim: Baleia como Animal de Poder"
-description: "A baleia como animal de poder guarda a memória ancestral e nos ensina a mergulhar no abismo interior. Entenda o canto que atravessa gerações."
-slug: "baleia-animal-de-poder-canto-memoria-ancestral"
-subnicho: "enciclopedia-animal"
-palavra_chave: "o que significa a baleia como animal de poder"
-tipo: "cluster"
-pilar_slug: "animais-de-poder"
+description: A baleia como animal de poder guarda a memória ancestral e nos ensina a mergulhar no abismo interior. Entenda o canto que atravessa gerações.
+slug: baleia-animal-de-poder-canto-memoria-ancestral
+subnicho: enciclopedia-animal
+palavra_chave: o que significa a baleia como animal de poder
+tipo: cluster
+pilar_slug: animais-de-poder
 data: "2026-11-29T19:43:24Z"
-imagem_capa: "/images/baleia-animal-de-poder-canto-memoria-ancestral.jpg"
-imagem_alt: "Baleia jubarte emergindo do oceano com cauda elevada ao pôr do sol, simbolizando o mergulho no abismo interior e a memória ancestral."
-autor: "Cecilia Aranha"
+imagem_capa: /images/baleia-animal-de-poder-canto-memoria-ancestral-documental.jpg
+imagem_alt: Registro fotográfico documental de Baleia em habitat natural
+autor: Cecilia Aranha
+imagem_legenda: "Fotografia documental de Baleia: Delphinapterus leucas beluga MNHN. Registro fotográfico: Jebulon (CC0)."
+imagem_fonte_url: "https://commons.wikimedia.org/wiki/File:Delphinapterus_leucas_beluga_MNHN.jpg"
 ---
 Quando a baleia atravessa seus sonhos, ou se repete em encontros e intuições, ela traz um sentido profundo: é a guardiã da memória ancestral e do canto que atravessa gerações. Como animal de poder, a baleia não fala da superfície nem da pressa, mas do mergulho. Ela ensina que descer ao abismo interior não é desaparecer — é retornar com algo a dizer. Você é chamado a escutar o que foi silenciado dentro de si e ao redor. O canto é antigo, mas continua ecoando, aguardando sua resposta.
 
@@ -18,6 +20,11 @@ Quando a baleia atravessa seus sonhos, ou se repete em encontros e intuições, 
 A baleia representa a memória viva da Terra e a capacidade de transitar entre a superfície luminosa e o abismo escuro. Em muitas tradições, ela é guardiã, parente e mapa. Sua presença ensina que lembrar é um ato de pertencimento, não de nostalgia. Ela carrega o registro dos ciclos longos e das travessias feitas sem pressa.
 
 Para os Maori de Aotearoa, as baleias descendem de Tangaroa, deus do oceano, e são kaitiaki — guardiãs do mar. O mito de Paikea conta a travessia de um ancestral montado numa baleia; a cauda, Te Hiku o te Ika, dá forma à Ilha Norte. Entre os Inuit, Sedna forma as belugas com os dedos. No litoral do Vietnã, ossos de baleias encalhadas guiam pescadores. A tradição xamânica chama a baleia de Recordação.
+
+<figure class="post-inline-figure">
+  <img src="/images/baleia-animal-de-poder-canto-memoria-ancestral.jpg" alt="Representação artística simbólica de Baleia" width="800" height="800" loading="lazy" decoding="async" />
+  <figcaption>Representação artística simbólica: a medicina arquetípica de Baleia no imaginário ancestral.</figcaption>
+</figure>
 
 ## Quais ensinamentos a baleia traz para o cotidiano?
 
