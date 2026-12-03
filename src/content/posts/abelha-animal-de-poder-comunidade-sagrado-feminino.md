@@ -1,15 +1,17 @@
 ---
 title: "O Mel Que Adia o Fim: Abelha como Animal de Poder"
 description: "Entenda o que significa a abelha como animal de poder: comunidade, sagrado feminino e memória ancestral que sustenta a vida."
-slug: "abelha-animal-de-poder-comunidade-sagrado-feminino"
-subnicho: "enciclopedia-animal"
-palavra_chave: "o que significa a abelha como animal de poder"
-tipo: "cluster"
-pilar_slug: "animal-de-poder-cobra-significado"
+slug: abelha-animal-de-poder-comunidade-sagrado-feminino
+subnicho: enciclopedia-animal
+palavra_chave: o que significa a abelha como animal de poder
+tipo: cluster
+pilar_slug: animal-de-poder-cobra-significado
 data: "2026-12-02T09:47:34Z"
-imagem_capa: "/images/abelha-animal-de-poder-comunidade-sagrado-feminino.jpg"
-imagem_alt: "Abelha nativa sem ferrão sobre flor amarela, símbolo de comunidade e memória ancestral"
-autor: "Cecilia Aranha"
+imagem_capa: /images/abelha-animal-de-poder-comunidade-sagrado-feminino-documental.jpg
+imagem_alt: Registro fotográfico documental de Abelha em habitat natural
+autor: Cecilia Aranha
+imagem_legenda: "Fotografia documental de Abelha: Apis mellifera carnica worker honeycomb 2. Registro fotográfico: Richard Bartz, Munich Makro Freak &amp; Beemaster Hubert Seibring, Munich which gave me advice and a protection suite ;) My dog cashed 6 bee-sticks on the nose, i cashed 4. (CC BY-SA 2.5)."
+imagem_fonte_url: "https://commons.wikimedia.org/wiki/File:Apis_mellifera_carnica_worker_honeycomb_2.jpg"
 ---
 Talvez você tenha percebido um zumbido insistente em dias de pressa. A pergunta que ele carrega é antiga: o que significa a abelha como animal de poder? Em essência, ela responde com a própria existência. A abelha não é apenas símbolo de trabalho e organização. É a guardiã da comunidade, o sopro do sagrado feminino e a memória ancestral que sustenta a vida. Quando ela cruza seu caminho, convida você a construir algo doce e duradouro sem se deixar devorar pela pressa.
 
@@ -20,6 +22,11 @@ A abelha como animal de poder representa comunidade consciente, sagrado feminino
 No Egito Antigo, contava-se que as abelhas nasceram das lágrimas de Rá, carregando realeza e alma em trânsito. Na Grécia, as sacerdotisas Melissae guardavam templos de Deméter e Ártemis. Platão associou almas virtuosas à forma de abelha, e os pitagóricos viam no hexágono o selo de Afrodite.
 
 Entre os povos indígenas do Brasil, abelhas nativas sem ferrão já eram manejadas antes da chegada da *Apis mellifera*. Uruçu vem de *eiru su*, "abelha grande"; mandaçaia significa "guarda bonita". No Xingu, o povo Ikpeng narra que a deusa Mari recebeu da abelha Papa Mel a dádiva do mel — um fio que liga a abelha aos [encantados da Amazônia](/posts/encantados-da-amazonia/). Essa teia simbólica dialoga com outras guardiãs, como vimos no [guia completo sobre a cobra como animal de poder](/posts/animal-de-poder-cobra-significado/), cuja troca de pele lembra os ciclos de transformação da colmeia.
+
+<figure class="post-inline-figure">
+  <img src="/images/abelha-animal-de-poder-comunidade-sagrado-feminino.jpg" alt="Representação artística simbólica de Abelha" width="800" height="800" loading="lazy" decoding="async" />
+  <figcaption>Representação artística simbólica: a medicina arquetípica de Abelha no imaginário ancestral.</figcaption>
+</figure>
 
 ## Quais ensinamentos a abelha traz para a vida cotidiana?
 
