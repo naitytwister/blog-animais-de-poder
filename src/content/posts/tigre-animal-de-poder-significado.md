@@ -1,15 +1,17 @@
 ---
 title: "O que significa o tigre como animal de poder: instinto e presença"
-description: "O tigre como animal de poder ensina a força silenciosa, a coragem e a espera do instante exato. Conheça o significado ancestral do guardião do Oeste."
-slug: "tigre-animal-de-poder-significado"
-subnicho: "enciclopedia-animal"
-palavra_chave: "o que significa o tigre como animal de poder"
-tipo: "cluster"
-pilar_slug: "animal-de-poder-cobra-significado"
+description: O tigre como animal de poder ensina a força silenciosa, a coragem e a espera do instante exato. Conheça o significado ancestral do guardião do Oeste.
+slug: tigre-animal-de-poder-significado
+subnicho: enciclopedia-animal
+palavra_chave: o que significa o tigre como animal de poder
+tipo: cluster
+pilar_slug: animal-de-poder-cobra-significado
 data: "2026-12-03T14:09:32Z"
-imagem_capa: "/images/tigre-animal-de-poder-significado.jpg"
-imagem_alt: "Tigre caminhando silenciosamente na penumbra da floresta, olhar fixo e dourado"
-autor: "Cecilia Aranha"
+imagem_capa: /images/tigre-animal-de-poder-significado-documental.jpg
+imagem_alt: Registro fotográfico documental de Tigre em habitat natural
+autor: Cecilia Aranha
+imagem_legenda: "Fotografia documental de Tigre: Tiger berlin-3. Registro fotográfico: Softeis (Public domain)."
+imagem_fonte_url: "https://commons.wikimedia.org/wiki/File:Tiger_berlin-3.jpg"
 ---
 O tigre como animal de poder não pede que você ruja. Ele sussurra que a força verdadeira mora no silêncio que precede o salto. Quando esse guardião cruza seu caminho — em sonhos, visões ou na repetição insistente de sua imagem —, ele o convoca a recuperar a soberania do instinto, a coragem que não se exibe e a sabedoria de agir apenas no instante exato. Você é chamado a aprender a caçar seus propósitos com paciência, não com pressa.
 
@@ -18,6 +20,11 @@ O tigre como animal de poder não pede que você ruja. Ele sussurra que a força
 O tigre é o maior felino do mundo e caça sozinho, movendo-se em silêncio até o instante exato da emboscada. Esse comportamento revela um ensinamento central: o instinto afiado não age por impulso, mas por precisão, e a paciência é a essência da energia felina.
 
 Nas tradições dos povos da Ásia, o tigre é reverenciado como o senhor das montanhas. Sua forma de caçar — aproximando-se sem ser percebido e calculando cada passo antes do ataque — ensina que a pressa é inimiga da estratégia. O tigre não persegue longas distâncias; ele espera, camuflado na penumbra, e age quando a presa se distrai. No xamanismo, esse comportamento transforma o tigre em mestre do tempo certo: sua força está na economia do gesto. Diferente do [guia sobre o lobo e a proteção da alcateia](/posts/lobo-animal-de-poder-protecao-alcateia-lealdade/), o tigre revela o caminho da soberania individual.
+
+<figure class="post-inline-figure">
+  <img src="/images/tigre-animal-de-poder-significado.jpg" alt="Representação artística simbólica de Tigre" width="800" height="800" loading="lazy" decoding="async" />
+  <figcaption>Representação artística simbólica: a medicina arquetípica de Tigre no imaginário ancestral.</figcaption>
+</figure>
 
 ## Quais os significados ancestrais do tigre como animal de poder?
 
