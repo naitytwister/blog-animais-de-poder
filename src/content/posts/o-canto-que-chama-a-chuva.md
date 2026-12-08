@@ -1,15 +1,17 @@
 ---
 title: "O Canto que Chama a Chuva: o que significa o sapo como animal de poder"
 description: "Entenda o significado do sapo como animal de poder: a travessia entre água e terra, a purificação e a coragem de renascer. Um ensaio ancestral."
-slug: "o-canto-que-chama-a-chuva"
-subnicho: "enciclopedia-animal"
-palavra_chave: "o que significa o sapo como animal de poder"
-tipo: "cluster"
-pilar_slug: "lobo-animal-de-poder-protecao-alcateia-lealdade"
+slug: o-canto-que-chama-a-chuva
+subnicho: enciclopedia-animal
+palavra_chave: o que significa o sapo como animal de poder
+tipo: cluster
+pilar_slug: lobo-animal-de-poder-protecao-alcateia-lealdade
 data: "2026-12-08T00:59:18Z"
-imagem_capa: "/images/o-canto-que-chama-a-chuva.jpg"
-imagem_alt: "Sapo repousando em folha verde à beira d'água, símbolo do animal de poder da transmutação"
-autor: "Cecilia Aranha"
+imagem_capa: /images/o-canto-que-chama-a-chuva-documental.jpg
+imagem_alt: Registro fotográfico documental de Sapo em habitat natural
+autor: Cecilia Aranha
+imagem_legenda: "Fotografia documental de Sapo: Dendrobates-tinctorius-Epipedobates-tricolor. Registro fotográfico: Holger Krisp (CC BY 3.0)."
+imagem_fonte_url: "https://commons.wikimedia.org/wiki/File:Dendrobates-tinctorius-Epipedobates-tricolor.jpg"
 ---
 O canto do sapo não pede licença. Ele irrompe como um chamado antigo, vindo da lama onde a água encontra a terra. Se esse som chegou até você — num sonho, numa noite de chuva ou numa inquietação sem nome —, talvez seja hora de reconhecer o que ele anuncia. O sapo como animal de poder significa a travessia entre as emoções e a matéria, o confronto com a própria sombra e a coragem de se purificar para renascer.
 
@@ -20,6 +22,11 @@ O sapo é chamado de senhor das duas vidas porque transita entre a água e a ter
 No Egito Antigo, a deusa-rã Heqet — deusa do parto e da ressurreição — guardava os nascimentos e as passagens. Os sapos emergiam da lama após a cheia do Nilo, como se a fertilidade brotasse do encontro entre a água e o barro. Essa imagem fala de uma escuta profunda: a vida nova não chega sem que a lama tenha sido amolecida.
 
 No oriente, o sapo de três pernas Chan Chu repousa sobre moedas, lembrando que a fartura também é um estado de espírito. Mas o coração dessa imagem não é o acúmulo, e sim a integração. O sapo não escolhe entre dois mundos — ele pertence aos dois.
+
+<figure class="post-inline-figure">
+  <img src="/images/o-canto-que-chama-a-chuva.jpg" alt="Representação artística simbólica de Sapo" width="800" height="800" loading="lazy" decoding="async" />
+  <figcaption>Representação artística simbólica: a medicina arquetípica de Sapo no imaginário ancestral.</figcaption>
+</figure>
 
 ## Que ensinamentos o sapo traz para quem sonha com o seu canto?
 
