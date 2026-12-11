@@ -1,15 +1,17 @@
 ---
-title: "O que significa o jacaré como animal de poder? Guardião das Águas"
-description: "O jacaré ensina paciência, sobrevivência ancestral e guarda das águas. Conheça o significado desse animal de poder no xamanismo."
-slug: "jacare-animal-de-poder-significado"
-subnicho: "enciclopedia-animal"
-palavra_chave: "o que significa o jacaré como animal de poder"
-tipo: "cluster"
-pilar_slug: "animal-de-poder-cobra-significado"
+title: O que significa o jacaré como animal de poder? Guardião das Águas
+description: O jacaré ensina paciência, sobrevivência ancestral e guarda das águas. Conheça o significado desse animal de poder no xamanismo.
+slug: jacare-animal-de-poder-significado
+subnicho: enciclopedia-animal
+palavra_chave: o que significa o jacaré como animal de poder
+tipo: cluster
+pilar_slug: animal-de-poder-cobra-significado
 data: "2026-12-11T05:00:58Z"
-imagem_capa: "/images/jacare-animal-de-poder-significado.jpg"
-imagem_alt: "Jacaré flutuando em águas escuras com os olhos acima da superfície, símbolo de paciência, memória ancestral e guarda das águas"
-autor: "Cecilia Aranha"
+imagem_capa: /images/jacare-animal-de-poder-significado-documental.jpg
+imagem_alt: Registro fotográfico documental de Jacaré em habitat natural
+autor: Cecilia Aranha
+imagem_legenda: "Fotografia documental de Jacaré: Caiman crocodylus crocodylus. Registro fotográfico: No machine-readable author provided. Escaladix assumed (based on copyright claims). (CC BY-SA 3.0)."
+imagem_fonte_url: "https://commons.wikimedia.org/wiki/File:Caiman_crocodylus_crocodylus.jpg"
 ---
 Antes de qualquer movimento brusco, o jacaré observa. Como [animal de poder](/posts/o-que-e-animal-de-poder/), ele representa a paciência ancestral e a capacidade de agir no instante exato, sem desperdiçar energia. Quando esse guardião emerge no seu caminho, costuma anunciar um tempo de imersão e proteção das fronteiras internas. Ele não se apressa; ele se prepara. Você é convidado a pausar e escutar o que se move por baixo da superfície.
 
@@ -20,6 +22,11 @@ O jacaré simboliza a paciência ativa, a sobrevivência profunda e a guarda das
 A língua tupi-guarani registra "jacaré" como îakaré, "aquele que olha de lado", descrevendo a percepção ampla que observa pela lateral. Em cosmologias amazônicas, o jacaré-açu é reconhecido como mestre da paciência: observa, afunda e espera.
 
 A lenda da Mãe-do-Terremoto conta que um jacaré sustenta o mundo; quando se move, a terra treme. Esse guardião de forças telúricas, conectado aos [encantados da Amazônia](/posts/encantados-da-amazonia/), ensina a imobilidade atenta: ver sem ser visto, esperar sem se apressar e avançar no instante exato.
+
+<figure class="post-inline-figure">
+  <img src="/images/jacare-animal-de-poder-significado.jpg" alt="Representação artística simbólica de Jacaré" width="800" height="800" loading="lazy" decoding="async" />
+  <figcaption>Representação artística simbólica: a medicina arquetípica de Jacaré no imaginário ancestral.</figcaption>
+</figure>
 
 ## Que ensinamentos o jacaré traz para os momentos de paciência e ação?
 
